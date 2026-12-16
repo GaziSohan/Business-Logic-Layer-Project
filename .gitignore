@@ -1,0 +1,11 @@
+# Large media - GitHub rejects files over 100 MB.
+# The two meeting recordings in this folder are 141 MB and 239 MB.
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Office files - keep them locally, add them only if you want them in the repo.
+~$*
+.DS_Store
+Thumbs.db

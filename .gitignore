@@ -9,3 +9,6 @@
 ~$*
 .DS_Store
 Thumbs.db
+
+# Raw Claude Code transcript - kept locally, not pushed (full tool output)
+conversation/raw/
